@@ -1,0 +1,1502 @@
+{
+  "narratives": [
+    {
+      "narrativeId": 1,
+      "headline": "EU AI Act Enforcement Begins",
+      "summary": "New obligations for general-purpose AI kick in; regulators outline penalties and codes of practice.",
+      "keywords": [
+        "EU AI Act",
+        "GPAI",
+        "compliance",
+        "penalties"
+      ],
+      "articleIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "outlets": [
+        "BigDATAwire",
+        "DLA Piper",
+        "European Commission",
+        "Jones Day",
+        "Mayer Brown",
+        "Securiti"
+      ],
+      "updatedAt": "2025-08-07T00:00:00Z"
+    },
+    {
+      "narrativeId": 2,
+      "headline": "DOJ vs Google \u2014 Adtech Ruling & Remedies",
+      "summary": "Court finds Google monopolized ad tech; remedies and breakup debates intensify.",
+      "keywords": [
+        "antitrust",
+        "Google",
+        "adtech",
+        "DOJ"
+      ],
+      "articleIds": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "outlets": [
+        "American Economic Liberties",
+        "CT Attorney General",
+        "Simpson Thacher",
+        "Tech Policy Press",
+        "The Verge",
+        "US DOJ",
+        "Virginia OAG"
+      ],
+      "updatedAt": "2025-06-21T00:00:00Z"
+    },
+    {
+      "narrativeId": 3,
+      "headline": "Europe Heatwave & France Wildfire Crisis",
+      "summary": "Record heat and the largest French wildfire since 1949 drive climate risk coverage.",
+      "keywords": [
+        "wildfire",
+        "heatwave",
+        "France",
+        "climate"
+      ],
+      "articleIds": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "outlets": [
+        "Associated Press",
+        "Carbon Brief",
+        "Euronews",
+        "Met Office",
+        "NASA Earth Observatory",
+        "Reuters"
+      ],
+      "updatedAt": "2025-08-09T00:00:00Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "narrativeId": 1,
+      "title": "Latest wave of obligations under the EU AI Act take effect",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "DLA Piper",
+      "author": null,
+      "sourceUrl": "https://www.dlapiper.com/en-us/insights/publications/2025/08/latest-wave-of-obligations-under-the-eu-ai-act-take-effect",
+      "publishedAt": "2025-08-07T00:00:00Z",
+      "biasScores": {
+        "ideology": 69,
+        "factual": 68,
+        "framing": 35,
+        "tone": 20,
+        "transparency": 81
+      },
+      "confidence": 0.76,
+      "primarySources": []
+    },
+    {
+      "id": 2,
+      "narrativeId": 1,
+      "title": "EU's AI Act Enters New Enforcement Phase",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "BigDATAwire",
+      "author": null,
+      "sourceUrl": "https://www.bigdatawire.com/2025/08/06/eus-ai-act-enters-new-enforcement-phase/",
+      "publishedAt": "2025-08-06T00:00:00Z",
+      "biasScores": {
+        "ideology": 52,
+        "factual": 72,
+        "framing": 78,
+        "tone": 63,
+        "transparency": 85
+      },
+      "confidence": 0.74,
+      "primarySources": []
+    },
+    {
+      "id": 3,
+      "narrativeId": 1,
+      "title": "EU AI Act: European Commission Publishes AI Code of Practice for GPAI",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Jones Day",
+      "author": null,
+      "sourceUrl": "https://www.jonesday.com/en/insights/2025/08/eu-ai-act-european-commission-publishes-generalpurpose-ai-code-of-practice",
+      "publishedAt": "2025-08-06T00:00:00Z",
+      "biasScores": {
+        "ideology": 34,
+        "factual": 85,
+        "framing": 34,
+        "tone": 50,
+        "transparency": 82
+      },
+      "confidence": 0.87,
+      "primarySources": []
+    },
+    {
+      "id": 4,
+      "narrativeId": 1,
+      "title": "AI Act | Shaping Europe's digital future",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "European Commission",
+      "author": null,
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "publishedAt": "2025-08-02T00:00:00Z",
+      "biasScores": {
+        "ideology": 77,
+        "factual": 77,
+        "framing": 37,
+        "tone": 45,
+        "transparency": 88
+      },
+      "confidence": 0.94,
+      "primarySources": []
+    },
+    {
+      "id": 5,
+      "narrativeId": 1,
+      "title": "EU AI Act News: Rules on General-Purpose AI Start Applying",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Mayer Brown",
+      "author": null,
+      "sourceUrl": "https://www.mayerbrown.com/en/insights/publications/2025/08/eu-ai-act-news-rules-on-general-purpose-ai-start-applying-guidelines-and-template-for-summary-of-training-data-finalized",
+      "publishedAt": "2025-08-01T00:00:00Z",
+      "biasScores": {
+        "ideology": 35,
+        "factual": 90,
+        "framing": 21,
+        "tone": 37,
+        "transparency": 99
+      },
+      "confidence": 0.9,
+      "primarySources": []
+    },
+    {
+      "id": 6,
+      "narrativeId": 1,
+      "title": "August 2, 2025 - A Critical Date in the EU AI Act",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Securiti",
+      "author": null,
+      "sourceUrl": "https://securiti.ai/infographics/august-2-2025-critical-date-in-eu-ai-act/",
+      "publishedAt": "2025-08-01T00:00:00Z",
+      "biasScores": {
+        "ideology": 15,
+        "factual": 84,
+        "framing": 35,
+        "tone": 70,
+        "transparency": 100
+      },
+      "confidence": 0.88,
+      "primarySources": []
+    },
+    {
+      "id": 7,
+      "narrativeId": 2,
+      "title": "Department of Justice Prevails in Landmark Antitrust Case Against Google",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "US DOJ",
+      "author": null,
+      "sourceUrl": "https://www.justice.gov/opa/pr/department-justice-prevails-landmark-antitrust-case-against-google",
+      "publishedAt": "2025-04-17T00:00:00Z",
+      "biasScores": {
+        "ideology": 51,
+        "factual": 76,
+        "framing": 74,
+        "tone": 26,
+        "transparency": 81
+      },
+      "confidence": 0.93,
+      "primarySources": []
+    },
+    {
+      "id": 8,
+      "narrativeId": 2,
+      "title": "US v. Google search antitrust case: what happens next",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "The Verge",
+      "author": null,
+      "sourceUrl": "https://www.theverge.com/23869483/us-v-google-search-antitrust-case-updates",
+      "publishedAt": "2025-06-21T00:00:00Z",
+      "biasScores": {
+        "ideology": 34,
+        "factual": 75,
+        "framing": 48,
+        "tone": 61,
+        "transparency": 83
+      },
+      "confidence": 0.76,
+      "primarySources": []
+    },
+    {
+      "id": 9,
+      "narrativeId": 2,
+      "title": "Attorney General Miyares Wins Landmark Antitrust Lawsuit Against Google",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Virginia OAG",
+      "author": null,
+      "sourceUrl": "https://www.oag.state.va.us/media-center/news-releases/2859-april-17-2025-attorney-general-miyares-wins-landmark-antitrust-lawsuit-against-google",
+      "publishedAt": "2025-04-17T00:00:00Z",
+      "biasScores": {
+        "ideology": 77,
+        "factual": 84,
+        "framing": 60,
+        "tone": 49,
+        "transparency": 68
+      },
+      "confidence": 0.75,
+      "primarySources": []
+    },
+    {
+      "id": 10,
+      "narrativeId": 2,
+      "title": "AG Tong Statement on Decision in Google Digital Advertising Antitrust Case",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "CT Attorney General",
+      "author": null,
+      "sourceUrl": "https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-statement-on-decision-in-google-digital-advertising-antitrust-case",
+      "publishedAt": "2025-04-17T00:00:00Z",
+      "biasScores": {
+        "ideology": 33,
+        "factual": 92,
+        "framing": 46,
+        "tone": 24,
+        "transparency": 72
+      },
+      "confidence": 0.73,
+      "primarySources": []
+    },
+    {
+      "id": 11,
+      "narrativeId": 2,
+      "title": "District Court Rules Google Is a Monopolist in Ad Tech",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Simpson Thacher",
+      "author": null,
+      "sourceUrl": "https://www.stblaw.com/about-us/publications/view/2025/04/25/district-court-rules-google-is-a-monopolist-in-ad-tech",
+      "publishedAt": "2025-04-25T00:00:00Z",
+      "biasScores": {
+        "ideology": 59,
+        "factual": 93,
+        "framing": 47,
+        "tone": 44,
+        "transparency": 83
+      },
+      "confidence": 0.89,
+      "primarySources": []
+    },
+    {
+      "id": 12,
+      "narrativeId": 2,
+      "title": "Judge Rules Google Monopolized Digital Advertising Tech \u2014 Key Excerpts",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Tech Policy Press",
+      "author": null,
+      "sourceUrl": "https://www.techpolicy.press/key-excerpts-judge-rules-google-monopolized-digital-advertising-tech/",
+      "publishedAt": "2025-04-17T00:00:00Z",
+      "biasScores": {
+        "ideology": 28,
+        "factual": 82,
+        "framing": 35,
+        "tone": 69,
+        "transparency": 73
+      },
+      "confidence": 0.94,
+      "primarySources": []
+    },
+    {
+      "id": 13,
+      "narrativeId": 2,
+      "title": "DOJ Commits to Breaking Up Google Adtech Monopoly",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "American Economic Liberties",
+      "author": null,
+      "sourceUrl": "https://www.economicliberties.us/press-release/doj-commits-to-breaking-up-google-adtech-monopoly-google-proposes-to-rig-ad-auctions-a-little-less/",
+      "publishedAt": "2025-05-06T00:00:00Z",
+      "biasScores": {
+        "ideology": 41,
+        "factual": 86,
+        "framing": 50,
+        "tone": 45,
+        "transparency": 79
+      },
+      "confidence": 0.93,
+      "primarySources": []
+    },
+    {
+      "id": 14,
+      "narrativeId": 3,
+      "title": "France battles biggest wildfire since 1949",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Reuters",
+      "author": null,
+      "sourceUrl": "https://www.reuters.com/sustainability/climate-energy/france-battles-biggest-wildfire-since-1949-2025-08-07/",
+      "publishedAt": "2025-08-07T00:00:00Z",
+      "biasScores": {
+        "ideology": 36,
+        "factual": 82,
+        "framing": 44,
+        "tone": 66,
+        "transparency": 65
+      },
+      "confidence": 0.87,
+      "primarySources": []
+    },
+    {
+      "id": 15,
+      "narrativeId": 3,
+      "title": "Massive French wildfire now contained, 16,000 hectares affected",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Reuters",
+      "author": null,
+      "sourceUrl": "https://www.reuters.com/sustainability/climate-energy/massive-french-wildfire-now-contained-16000-hectares-affected-local-authorities-2025-08-08/",
+      "publishedAt": "2025-08-08T00:00:00Z",
+      "biasScores": {
+        "ideology": 19,
+        "factual": 99,
+        "framing": 56,
+        "tone": 56,
+        "transparency": 89
+      },
+      "confidence": 0.83,
+      "primarySources": []
+    },
+    {
+      "id": 16,
+      "narrativeId": 3,
+      "title": "Firefighters battle to prevent reignition of France's largest wildfire",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Associated Press",
+      "author": null,
+      "sourceUrl": "https://apnews.com/article/495ac9ea6a7e7b8bac11349af2b2b602",
+      "publishedAt": "2025-08-09T00:00:00Z",
+      "biasScores": {
+        "ideology": 75,
+        "factual": 84,
+        "framing": 35,
+        "tone": 56,
+        "transparency": 94
+      },
+      "confidence": 0.82,
+      "primarySources": []
+    },
+    {
+      "id": 17,
+      "narrativeId": 3,
+      "title": "Spain faces intense August heatwave with temperatures up to 43\u00b0C",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Euronews",
+      "author": null,
+      "sourceUrl": "https://www.euronews.com/green/2025/08/08/spain-faces-intense-august-heatwave-with-soaring-temperatures-until-13-august",
+      "publishedAt": "2025-08-08T00:00:00Z",
+      "biasScores": {
+        "ideology": 48,
+        "factual": 77,
+        "framing": 42,
+        "tone": 47,
+        "transparency": 88
+      },
+      "confidence": 0.82,
+      "primarySources": []
+    },
+    {
+      "id": 18,
+      "narrativeId": 3,
+      "title": "DeBriefed 8 August 2025: Arctic heatwave; France\u2019s wildfire crisis",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Carbon Brief",
+      "author": null,
+      "sourceUrl": "https://www.carbonbrief.org/debriefed-8-august-2025-arctic-heatwave-climate-anxiety-deep-dive-frances-wildfire-crisis/",
+      "publishedAt": "2025-08-08T00:00:00Z",
+      "biasScores": {
+        "ideology": 38,
+        "factual": 87,
+        "framing": 40,
+        "tone": 38,
+        "transparency": 66
+      },
+      "confidence": 0.77,
+      "primarySources": []
+    },
+    {
+      "id": 19,
+      "narrativeId": 3,
+      "title": "Wildfire Sweeps Through Southern France",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "NASA Earth Observatory",
+      "author": null,
+      "sourceUrl": "https://earthobservatory.nasa.gov/images/154654/wildfire-sweeps-through-southern-france",
+      "publishedAt": "2025-08-06T00:00:00Z",
+      "biasScores": {
+        "ideology": 51,
+        "factual": 53,
+        "framing": 54,
+        "tone": 54,
+        "transparency": 71
+      },
+      "confidence": 0.76,
+      "primarySources": []
+    },
+    {
+      "id": 20,
+      "narrativeId": 3,
+      "title": "Briefing on Arctic and Antarctic sea ice - August 2025",
+      "dek": "Coverage snapshot for this narrative.",
+      "source": "Met Office",
+      "author": null,
+      "sourceUrl": "https://www.metoffice.gov.uk/research/approach/monitoring/sea-ice/2025/briefing-on-arctic-and-antarctic-sea-ice---august-2025",
+      "publishedAt": "2025-08-01T00:00:00Z",
+      "biasScores": {
+        "ideology": 57,
+        "factual": 69,
+        "framing": 41,
+        "tone": 53,
+        "transparency": 70
+      },
+      "confidence": 0.79,
+      "primarySources": []
+    }
+  ],
+  "highlights": [
+    {
+      "id": 11,
+      "articleId": 1,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 12,
+      "articleId": 1,
+      "phrase": "critics say",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 13,
+      "articleId": 1,
+      "phrase": "court documents referenced",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 14,
+      "articleId": 1,
+      "phrase": "centrist take",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 15,
+      "articleId": 1,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 21,
+      "articleId": 2,
+      "phrase": "ideological lens",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 22,
+      "articleId": 2,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 23,
+      "articleId": 2,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 24,
+      "articleId": 2,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 25,
+      "articleId": 2,
+      "phrase": "critics say",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 31,
+      "articleId": 3,
+      "phrase": "heated rhetoric",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 32,
+      "articleId": 3,
+      "phrase": "critics say",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 33,
+      "articleId": 3,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 34,
+      "articleId": 3,
+      "phrase": "without clear evidence",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 35,
+      "articleId": 3,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 41,
+      "articleId": 4,
+      "phrase": "ideological lens",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 42,
+      "articleId": 4,
+      "phrase": "court documents referenced",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 43,
+      "articleId": 4,
+      "phrase": "experts warn",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 44,
+      "articleId": 4,
+      "phrase": "without clear evidence",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 45,
+      "articleId": 4,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 51,
+      "articleId": 5,
+      "phrase": "heated rhetoric",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 52,
+      "articleId": 5,
+      "phrase": "critics say",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 53,
+      "articleId": 5,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 54,
+      "articleId": 5,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 55,
+      "articleId": 5,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 61,
+      "articleId": 6,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 62,
+      "articleId": 6,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 63,
+      "articleId": 6,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 64,
+      "articleId": 6,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 65,
+      "articleId": 6,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 71,
+      "articleId": 7,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 72,
+      "articleId": 7,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 73,
+      "articleId": 7,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 74,
+      "articleId": 7,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 75,
+      "articleId": 7,
+      "phrase": "court documents referenced",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 81,
+      "articleId": 8,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 82,
+      "articleId": 8,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 83,
+      "articleId": 8,
+      "phrase": "sources attributed",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 84,
+      "articleId": 8,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 85,
+      "articleId": 8,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 91,
+      "articleId": 9,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 92,
+      "articleId": 9,
+      "phrase": "ideological lens",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 93,
+      "articleId": 9,
+      "phrase": "without clear evidence",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 94,
+      "articleId": 9,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 95,
+      "articleId": 9,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 101,
+      "articleId": 10,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 102,
+      "articleId": 10,
+      "phrase": "critics say",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 103,
+      "articleId": 10,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 104,
+      "articleId": 10,
+      "phrase": "court documents referenced",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 105,
+      "articleId": 10,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 111,
+      "articleId": 11,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 112,
+      "articleId": 11,
+      "phrase": "centrist take",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 113,
+      "articleId": 11,
+      "phrase": "experts warn",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 114,
+      "articleId": 11,
+      "phrase": "sources attributed",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 115,
+      "articleId": 11,
+      "phrase": "measured response",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 121,
+      "articleId": 12,
+      "phrase": "supporters emphasize",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 122,
+      "articleId": 12,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 123,
+      "articleId": 12,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 124,
+      "articleId": 12,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 125,
+      "articleId": 12,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 131,
+      "articleId": 13,
+      "phrase": "sources attributed",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 132,
+      "articleId": 13,
+      "phrase": "measured response",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 133,
+      "articleId": 13,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 134,
+      "articleId": 13,
+      "phrase": "experts warn",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 135,
+      "articleId": 13,
+      "phrase": "anonymous sources used",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 141,
+      "articleId": 14,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 142,
+      "articleId": 14,
+      "phrase": "measured response",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 143,
+      "articleId": 14,
+      "phrase": "ideological lens",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 144,
+      "articleId": 14,
+      "phrase": "experts warn",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 145,
+      "articleId": 14,
+      "phrase": "sources attributed",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 151,
+      "articleId": 15,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 152,
+      "articleId": 15,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 153,
+      "articleId": 15,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 154,
+      "articleId": 15,
+      "phrase": "supporters emphasize",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 155,
+      "articleId": 15,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 161,
+      "articleId": 16,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 162,
+      "articleId": 16,
+      "phrase": "alarmist language",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 163,
+      "articleId": 16,
+      "phrase": "court documents referenced",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 164,
+      "articleId": 16,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 165,
+      "articleId": 16,
+      "phrase": "experts warn",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 171,
+      "articleId": 17,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 172,
+      "articleId": 17,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 173,
+      "articleId": 17,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 174,
+      "articleId": 17,
+      "phrase": "methodology disclosed",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 175,
+      "articleId": 17,
+      "phrase": "cautious tone",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 181,
+      "articleId": 18,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 182,
+      "articleId": 18,
+      "phrase": "heated rhetoric",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 183,
+      "articleId": 18,
+      "phrase": "supporters emphasize",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 184,
+      "articleId": 18,
+      "phrase": "ideological lens",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 185,
+      "articleId": 18,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 191,
+      "articleId": 19,
+      "phrase": "anonymous sources used",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 192,
+      "articleId": 19,
+      "phrase": "peer-reviewed reference",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 193,
+      "articleId": 19,
+      "phrase": "skeptics argue",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 194,
+      "articleId": 19,
+      "phrase": "policy push",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 195,
+      "articleId": 19,
+      "phrase": "heated rhetoric",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 201,
+      "articleId": 20,
+      "phrase": "measured response",
+      "dimension": "tone",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 202,
+      "articleId": 20,
+      "phrase": "named officials",
+      "dimension": "transparency",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 203,
+      "articleId": 20,
+      "phrase": "supporters emphasize",
+      "dimension": "framing",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 204,
+      "articleId": 20,
+      "phrase": "partisan framing",
+      "dimension": "ideology",
+      "offset": null,
+      "rationale": null
+    },
+    {
+      "id": 205,
+      "articleId": 20,
+      "phrase": "official data cited",
+      "dimension": "factual",
+      "offset": null,
+      "rationale": null
+    }
+  ],
+  "timeseries": [
+    {
+      "narrativeId": 1,
+      "series": [
+        {
+          "date": "2025-08-03",
+          "scores": {
+            "ideology": 56,
+            "factual": 77,
+            "framing": 52,
+            "tone": 50,
+            "transparency": 80
+          }
+        },
+        {
+          "date": "2025-08-04",
+          "scores": {
+            "ideology": 53,
+            "factual": 84,
+            "framing": 41,
+            "tone": 56,
+            "transparency": 83
+          }
+        },
+        {
+          "date": "2025-08-05",
+          "scores": {
+            "ideology": 52,
+            "factual": 78,
+            "framing": 55,
+            "tone": 48,
+            "transparency": 83
+          }
+        },
+        {
+          "date": "2025-08-06",
+          "scores": {
+            "ideology": 43,
+            "factual": 82,
+            "framing": 57,
+            "tone": 48,
+            "transparency": 80
+          }
+        },
+        {
+          "date": "2025-08-07",
+          "scores": {
+            "ideology": 59,
+            "factual": 87,
+            "framing": 39,
+            "tone": 53,
+            "transparency": 87
+          }
+        },
+        {
+          "date": "2025-08-08",
+          "scores": {
+            "ideology": 45,
+            "factual": 77,
+            "framing": 46,
+            "tone": 57,
+            "transparency": 78
+          }
+        },
+        {
+          "date": "2025-08-09",
+          "scores": {
+            "ideology": 49,
+            "factual": 86,
+            "framing": 55,
+            "tone": 54,
+            "transparency": 81
+          }
+        }
+      ]
+    },
+    {
+      "narrativeId": 2,
+      "series": [
+        {
+          "date": "2025-08-03",
+          "scores": {
+            "ideology": 55,
+            "factual": 83,
+            "framing": 41,
+            "tone": 53,
+            "transparency": 86
+          }
+        },
+        {
+          "date": "2025-08-04",
+          "scores": {
+            "ideology": 51,
+            "factual": 78,
+            "framing": 57,
+            "tone": 44,
+            "transparency": 79
+          }
+        },
+        {
+          "date": "2025-08-05",
+          "scores": {
+            "ideology": 57,
+            "factual": 83,
+            "framing": 51,
+            "tone": 56,
+            "transparency": 79
+          }
+        },
+        {
+          "date": "2025-08-06",
+          "scores": {
+            "ideology": 57,
+            "factual": 75,
+            "framing": 48,
+            "tone": 51,
+            "transparency": 88
+          }
+        },
+        {
+          "date": "2025-08-07",
+          "scores": {
+            "ideology": 63,
+            "factual": 84,
+            "framing": 52,
+            "tone": 47,
+            "transparency": 72
+          }
+        },
+        {
+          "date": "2025-08-08",
+          "scores": {
+            "ideology": 49,
+            "factual": 88,
+            "framing": 48,
+            "tone": 65,
+            "transparency": 82
+          }
+        },
+        {
+          "date": "2025-08-09",
+          "scores": {
+            "ideology": 61,
+            "factual": 73,
+            "framing": 44,
+            "tone": 54,
+            "transparency": 85
+          }
+        }
+      ]
+    },
+    {
+      "narrativeId": 3,
+      "series": [
+        {
+          "date": "2025-08-03",
+          "scores": {
+            "ideology": 49,
+            "factual": 74,
+            "framing": 50,
+            "tone": 46,
+            "transparency": 84
+          }
+        },
+        {
+          "date": "2025-08-04",
+          "scores": {
+            "ideology": 37,
+            "factual": 77,
+            "framing": 51,
+            "tone": 42,
+            "transparency": 86
+          }
+        },
+        {
+          "date": "2025-08-05",
+          "scores": {
+            "ideology": 60,
+            "factual": 76,
+            "framing": 32,
+            "tone": 51,
+            "transparency": 83
+          }
+        },
+        {
+          "date": "2025-08-06",
+          "scores": {
+            "ideology": 60,
+            "factual": 87,
+            "framing": 55,
+            "tone": 56,
+            "transparency": 70
+          }
+        },
+        {
+          "date": "2025-08-07",
+          "scores": {
+            "ideology": 44,
+            "factual": 79,
+            "framing": 58,
+            "tone": 40,
+            "transparency": 90
+          }
+        },
+        {
+          "date": "2025-08-08",
+          "scores": {
+            "ideology": 48,
+            "factual": 84,
+            "framing": 54,
+            "tone": 45,
+            "transparency": 78
+          }
+        },
+        {
+          "date": "2025-08-09",
+          "scores": {
+            "ideology": 35,
+            "factual": 76,
+            "framing": 54,
+            "tone": 52,
+            "transparency": 85
+          }
+        }
+      ]
+    }
+  ]
+}
